@@ -1,0 +1,20 @@
+name: Publier la mise à jour
+run-name: Publication de Stryx Studio
+# Se lance seulement à la main, par le propriétaire du dépôt.
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: github.actor == github.repository_owner
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: paquet
+      - name: Assembler, vérifier et publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash publier.sh
