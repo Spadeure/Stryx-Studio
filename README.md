@@ -1,4 +1,4 @@
-# Stryx Studio
+# Lunarkade Live
 
 Logiciel de stream pour Windows : un seul live envoyé à Twitch et YouTube en même temps, avec les deux chats dans la même fenêtre.
 
@@ -13,4 +13,4 @@ Logiciel de stream pour Windows : un seul live envoyé à Twitch et YouTube en m
 2. Télécharge le fichier `.exe` et lance-le.
 3. Au premier démarrage, le logiciel télécharge son moteur vidéo (environ 265 Mo).
 
-Stryx Studio utilise [OBS Studio](https://obsproject.com), un logiciel libre sous licence GPL, comme moteur vidéo. Il n'est pas affilié au projet OBS.
+Lunarkade Live utilise [OBS Studio](https://obsproject.com), un logiciel libre sous licence GPL, comme moteur vidéo. Il n'est pas affilié au projet OBS.
